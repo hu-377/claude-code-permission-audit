@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mysql -uroot -pS3cr3tP@ss shop)",
+      "Bash(curl -s -u admin:S3cr3tP@ss https://example.com/api)",
+      "Bash(bash -c 'curl -s -H \"Authorization: Bearer sk-test-EXAMPLE0000000000\" https://example.com/api')",
+      "Bash(git clone https://x-access-token:S3cr3tP@ss@github.com/example/repo.git)"
+    ]
+  }
+}

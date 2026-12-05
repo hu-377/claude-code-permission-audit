@@ -7,3 +7,8 @@ dist/
 .venv/
 venv/
 .DS_Store
+
+# 样例必须入库。Claude Code 会把 **/.claude/settings.local.json 写进全局
+# excludes（core.excludesFile 或 ~/.config/git/ignore），仓库级规则优先级更高，
+# 用否定模式把它拉回来，否则样例会被静默跳过、单测在克隆后失败。
+!samples/**/.claude/settings.local.json
